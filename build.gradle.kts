@@ -1,9 +1,10 @@
 import org.gradle.internal.os.OperatingSystem
+import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeTarget
 
 plugins {
-    alias(libs.plugins.android.application)
+    alias(libs.plugins.android.kmp.library)
     alias(libs.plugins.kotlin.multiplatform)
     alias(libs.plugins.dokka)
     alias(libs.plugins.gitSemVer)
@@ -19,21 +20,6 @@ repositories {
     mavenCentral()
 }
 
-android {
-    namespace = group.toString()
-    compileSdk =
-        libs.versions.android.compileSdk
-            .get()
-            .toInt()
-    sourceSets["main"].manifest.srcFile("src/androidMain/AndroidManifest.xml")
-    defaultConfig {
-        minSdk =
-            libs.versions.android.minSdk
-                .get()
-                .toInt()
-    }
-}
-
 kotlin {
     jvmToolchain(21)
 
@@ -42,7 +28,12 @@ kotlin {
         freeCompilerArgs.add("-Xexpect-actual-classes")
     }
 
-    androidTarget()
+    android {
+        namespace = group.toString()
+        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        minSdk = libs.versions.android.minSdk.get().toInt()
+        withHostTest { }
+    }
 
     jvm {
         compilerOptions {
@@ -56,10 +47,24 @@ kotlin {
         }
     }
 
-    js(IR) {
+    js {
         browser()
         nodejs()
         binaries.executable()
+    }
+
+    @OptIn(ExperimentalWasmDsl::class)
+    wasmJs {
+        browser()
+        nodejs()
+        d8()
+        binaries.library()
+    }
+
+    @OptIn(ExperimentalWasmDsl::class)
+    wasmWasi {
+        wasmtime()
+        binaries.library()
     }
 
     val nativeSetup: KotlinNativeTarget.() -> Unit = {
@@ -83,15 +88,15 @@ kotlin {
     /*
      * Apple OSs
      */
-    macosX64(nativeSetup)
     macosArm64(nativeSetup)
     iosArm64(nativeSetup)
     iosSimulatorArm64(nativeSetup)
-    watchosArm32(nativeSetup)
-    watchosArm64(nativeSetup)
-    watchosSimulatorArm64(nativeSetup)
+    iosX64(nativeSetup)
     tvosArm64(nativeSetup)
     tvosSimulatorArm64(nativeSetup)
+    watchosArm64(nativeSetup)
+    watchosDeviceArm64(nativeSetup)
+    watchosSimulatorArm64(nativeSetup)
 
     val os = OperatingSystem.current()
     val excludeTargets =
@@ -123,8 +128,8 @@ kotlin {
 
 signing {
     if (System.getenv("CI") == "true") {
-        val signingKey: String? by project
-        val signingPassword: String? by project
+        val signingKey = providers.gradleProperty("signingKey").orNull
+        val signingPassword = providers.gradleProperty("signingPassword").orNull
         useInMemoryPgpKeys(signingKey, signingPassword)
     }
 }
