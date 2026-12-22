@@ -1,3 +1,56 @@
+## [2.0.0](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/compare/1.0.11...2.0.0) (2026-12-22)
+
+### ⚠ BREAKING CHANGES
+
+* the macosX64 and watchosArm32 artifacts are no longer published.
+
+### Features
+
+* migrate to AGP 9 KMP library plugin and add Wasm targets ([f9149f3](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/f9149f30ce84f586abfbe9a8fad662a0d0a35a59))
+
+### Dependency updates
+
+* **api-deps:** bump kotlin to 2.2.21 ([7055cc1](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/7055cc16e6a6aef38bd1e7d53112c474f0e88e48))
+* **core-deps:** update dependency org.jetbrains.kotlin.multiplatform to v2.4.21 ([#297](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/297)) ([a8fb81a](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/a8fb81afebabf302c4f69184d1109e51c78584e2))
+* **deps:** update dependency com.android.application to v8.13.1 ([#274](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/274)) ([5b066f2](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/5b066f276c0145320f55ad8e6cd860512e945a24))
+* **deps:** update dependency com.android.application to v8.13.2 ([#282](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/282)) ([42f0db6](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/42f0db6e32d6732dae47ca3ca13f48f026164989))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#263](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/263)) ([317d6ea](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/317d6ea55c8e4e5b33af92c0987d903300283f9a))
+* **deps:** update gradle to v9.4.1 ([#299](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/299)) ([dc7d63b](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/dc7d63b28048cbd4802adff2dc8af847916ffe1e))
+* **deps:** update node.js to 22.21 ([#264](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/264)) ([ce2e43b](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/ce2e43b1e7e706e26932042b9991ee58842b44dc))
+* **deps:** update node.js to 24.17 ([#307](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/307)) ([7d82696](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/7d826963d1df0a1fc644604d444efe19532bda0e))
+* **deps:** update node.js to 24.22 ([#320](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/320)) ([35b0f1d](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/35b0f1d1509abe3a775b16752da0a659ce8cdfae))
+* **deps:** update node.js to 24.23 ([#321](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/321)) ([2e98a29](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/2e98a2988bdf461d33181d216a16970ecc8243fc))
+* **deps:** update node.js to v24 ([#271](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/271)) ([b95ecfe](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/b95ecfe2199817328d5a6f090f97a0ec019c3366))
+* **deps:** update node.js to v26 ([#317](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/317)) ([f31119d](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/f31119d53002346f68e43b46f7446617bcea9aac))
+* **deps:** update plugin com.gradle.develocity to v4.5.1 ([#324](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/324)) ([e0c7e0f](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/e0c7e0fe20dd1e946b960caea21524f850492b51))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#312](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/312)) ([7d00f59](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/7d00f59a1d8587e3b44c989f9a6da53964a163cf))
+* **deps:** update plugin gitsemver to v7.0.25 ([#266](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/266)) ([716432a](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/716432a48bdf5ae3ff1acbc6708c868cc6736b19))
+* **deps:** update plugin gitsemver to v7.1.0 ([#325](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/325)) ([c343eb6](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/c343eb6bb712dce22cd7475df5739511caa987bf))
+* **deps:** update plugin gitsemver to v7.3.0 ([#313](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/313)) ([cf90849](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/cf90849fa363c2c663d346e29a705b2952c5c70f))
+* **deps:** update plugin kotlin-qa to v0.100.3 ([#285](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/285)) ([82fee51](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/82fee51d874728fd3a9618970c93e32f644fc0fe))
+* **deps:** update plugin kotlin-qa to v0.96.0 ([#272](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/272)) ([9f9d477](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/9f9d477dead63b5a8e9e4f5a0d3b477bb543b89c))
+* **deps:** update plugin kotlin-qa to v0.97.0 ([#275](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/275)) ([7aaef8a](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/7aaef8a3d1cc7837492eb5ca8b996b41b2a74ecc))
+* **deps:** update plugin org.danilopianini.gradle-pre-commit-git-hooks to v2.1.27 ([#267](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/267)) ([b6e6813](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/b6e681327c8d6595302207650cfe6a8dff3b4480))
+* **deps:** update plugin publishoncentral to v9.4.0 ([#314](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/314)) ([065703f](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/065703f6ab4876622d1dc83aabc8a39eb49b1663))
+* **deps:** update plugin tasktree to v4.0.2 ([#293](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/293)) ([eab5d6e](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/eab5d6e3a938ef40c3809e8c9c1ea283bc5a2ba6))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#316](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/316)) ([9161a83](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/9161a837e4444554f1ab9e88b11e75b51d0e728d))
+* update README.md and provide exemplar `local.properties` file ([8dd1844](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/8dd1844a61e41ef66946bb853841fbb65ed81087))
+
+### Build and continuous integration
+
+* **deps:** update actions/checkout action to v5.0.1 ([#277](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/277)) ([37c89cf](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/37c89cf4a8155c748763e915ba6b1a264e64fc75))
+* **deps:** update actions/checkout action to v7 ([#333](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/333)) ([4cdb075](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/4cdb075137d23c82c5e2a210e80c6d734ac8fd13))
+* **deps:** update actions/setup-node action to v6.1.0 ([#280](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/280)) ([ae5b60d](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/ae5b60d5d7a62f2a84e8e533014c876955eae5b7))
+* **deps:** update actions/setup-node action to v6.5.0 ([#315](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/315)) ([6811d37](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/6811d37aa340c73d19d65a5fe22ac0a596c91aa4))
+* **deps:** update actions/setup-node action to v7 ([#334](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/334)) ([ef67398](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/ef673986879e62fd0a5bace91e0c6aa1191133fd))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.52 ([#273](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/273)) ([b6ef193](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/b6ef1937d7c93cf04e7a0c03fe53ebba105ae35f))
+* **deps:** update dependency macos github actions runner to v26 ([#318](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/318)) ([0f66bb0](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/0f66bb0b428a0c844847327a165887776e653b74))
+* **deps:** update dependency ubuntu github actions runner to v26 ([#319](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/issues/319)) ([62919c9](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/62919c990636da8e0e569aaf20964c20f3a39d11))
+* disable non-stable releases on Central ([4ac3bc9](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/commit/4ac3bc9db6a941c82b48c5e5c4e49f07167af59f))
+
 ## [1.0.11](https://github.com/DanySK/template-for-kotlin-multiplatform-applications/compare/1.0.10...1.0.11) (2025-10-15)
 
 ### Dependency updates
